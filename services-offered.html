@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services - Afya Bora Hospital</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .page-header {
+            background: linear-gradient(135deg, #2e7d32, #1b5e20);
+            color: white;
+            padding: 50px 20px;
+            text-align: center;
+            border-radius: 10px;
+            margin-bottom: 40px;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            padding: 20px;
+        }
+        
+        .service-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: all 0.3s;
+            border-bottom: 4px solid #4caf50;
+        }
+        
+        .service-card:hover {
+            transform: scale(1.02);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+        
+        .service-icon {
+            background: #e8f5e9;
+            padding: 30px;
+            text-align: center;
+            font-size: 48px;
+        }
+        
+        .service-content {
+            padding: 25px;
+        }
+        
+        .service-content h3 {
+            color: #2e7d32;
+            font-size: 24px;
+            margin-bottom: 15px;
+        }
+        
+        .service-description {
+            color: #666;
+            margin-bottom: 15px;
+        }
+        
+        .service-features {
+            list-style: none;
+            margin: 15px 0;
+        }
+        
+        .service-features li {
+            padding: 8px 0;
+            border-bottom: 1px dashed #e0e0e0;
+        }
+        
+        .service-features li:before {
+            content: "✓";
+            color: #4caf50;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+        
+        .service-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 20px;
+            padding-top: 15px;
+            border-top: 2px solid #e8f5e9;
+        }
+        
+        .service-price {
+            font-size: 20px;
+            font-weight: bold;
+            color: #2e7d32;
+        }
+        
+        .book-btn {
+            background: #4caf50;
+            color: white;
+            padding: 8px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+        
+        .book-btn:hover {
+            background: #2e7d32;
+        }
+        
+        .service-category {
+            display: inline-block;
+            background: #e8f5e9;
+            color: #2e7d32;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+        
+        .emergency-banner {
+            background: linear-gradient(135deg, #f44336, #d32f2f);
+            color: white;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            margin: 40px 0;
+        }
+        
+        .insurance-section {
+            background: #fff3e0;
+            padding: 30px;
+            border-radius: 10px;
+            margin: 30px 0;
+        }
+        
+        .insurance-logos {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+            margin-top: 20px;
+        }
+        
+        .insurance-item {
+            background: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+             <img src="C:\xampp\htdocs\Hospital\hospital.png" alt= "Afya Bora logo" class="logo">
+            <h1 class="hospital-name">Afya Bora Hospital</h1>
+        </div>
+        
+        <nav>
+            <ul>
+                <li><a href="hospital.html">Home</a></li>
+                <li>
+                    <a href="departments.html">Departments</a>
+                    <div class="dropdown-content">
+                        <a href="departments.html#emergency">Emergency Medicine</a>
+                        <a href="departments.html#cardiology">Cardiology</a>
+                        <a href="departments.html#pediatrics">Pediatrics</a>
+                    </div>
+                </li>
+                <li>
+                    <a href="services.html">Services Offered</a>
+                    <div class="dropdown-content">
+                        <a href="#consultation">Medical Consultation</a>
+                        <a href="#pharmacy">Pharmacy Services</a>
+                        <a href="#laboratory">Laboratory Services</a>
+                        <a href="#radiology">Radiology & Imaging</a>
+                        <a href="#surgery">Surgical Services</a>
+                        <a href="#therapy">Therapy Services</a>
+                    </div>
+                </li>
+                <li>
+                    <a href="careers.html">Careers</a>
+                    <div class="dropdown-content">
+                        <a href="careers.html#doctors">Doctor Positions</a>
+                        <a href="careers.html#nurses">Nurse Positions</a>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="page-header">
+            <h1>⚕️ Our Medical Services</h1>
+            <p>Comprehensive Healthcare Services Tailored to Your Needs</p>
+            <p>Quality Care • Advanced Technology • Experienced Professionals</p>
+        </div>
+
+        <div class="emergency-banner">
+            <h2>🚨 24/7 Emergency Services</h2>
+            <p style="font-size: 20px;">Immediate care when you need it most</p>
+            <p style="font-size: 24px; font-weight: bold;">Call: +254 700 000 911</p>
+        </div>
+
+        <div class="services-grid">
+            <!-- Consultation Services -->
+            <div class="service-card" id="consultation">
+                <div class="service-icon">🩺</div>
+                <div class="service-content">
+                    <span class="service-category">Outpatient</span>
+                    <h3>Medical Consultation</h3>
+                    <p class="service-description">Expert medical advice from our experienced physicians</p>
+                    <ul class="service-features">
+                        <li>General consultation with physicians</li>
+                        <li>Specialist consultation (Cardiology, Neurology, etc.)</li>
+                        <li>Follow-up appointments</li>
+                        <li>Health check-ups and screenings</li>
+                        <li>Telemedicine/virtual consultations</li>
+                    </ul>
+                    <div class="service-footer">
+                        <span class="service-price">From KSH 2,500</span>
+                        <a href="#book" class="book-btn">Book Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pharmacy Services -->
+            <div class="service-card" id="pharmacy">
+                <div class="service-icon">💊</div>
+                <div class="service-content">
+                    <span class="service-category">Pharmacy</span>
+                    <h3>Pharmacy Services</h3>
+                    <p class="service-description">Full-service pharmacy with qualified pharmacists</p>
+                    <ul class="service-features">
+                        <li>Prescription dispensing</li>
+                        <li>Over-the-counter medications</li>
+                        <li>Medication counseling</li>
+                        <li>Chronic disease medication management</li>
+                        <li>Home delivery available</li>
+                        <li>24/7 emergency pharmacy</li>
+                    </ul>
+                    <div class="service-footer">
+                        <span class="service-price">Competitive prices</span>
+                        <a href="#book" class="book-btn">Visit Pharmacy</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Laboratory Services -->
+            <div class="service-card" id="laboratory">
+                <div class="service-icon">🔬</div>
+                <div class="service-content">
+                    <span class="service-category">Diagnostics</span>
+                    <h3>Laboratory Services</h3>
+                    <p class="service-description">State-of-the-art diagnostic laboratory</p>
+                    <ul class="service-features">
+                        <li>Blood tests (Complete Blood Count, Chemistry)</li>
+                        <li>Urinalysis and stool analysis</li>
+                        <li>Microbiology cultures</li>
+                        <li>Hormone and tumor markers</li>
+                        <li>COVID-19 testing</li>
+                        <li>Results within 24 hours</li>
+                    </ul>
+                    <div class="service-footer">
+                        <span class="service-price">Affordable rates</span>
+                        <a href="#book" class="book-btn">Book Test</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Radiology & Imaging -->
+            <div class="service-card" id="radiology">
+                <div class="service-icon">📊</div>
+                <div class="service-content">
+                    <span class="service-category">Imaging</span>
+                    <h3>Radiology & Imaging</h3>
+                    <p class="service-description">Advanced imaging technology for accurate diagnosis</p>
+                    <ul class="service-features">
+                        <li>X-ray services</li>
+                        <li>Ultrasound (Abdominal, Pelvic, Obstetric)</li>
+                        <li>CT Scan (Computed Tomography)</li>
+                        <li>MRI (Magnetic Resonance Imaging)</li>
+                        <li>Mammography</li>
+                        <li>Bone density scan</li>
+                    </ul>
+                    <div class="service-footer">
+                        <span class="service-price">Insurance accepted</span>
+                        <a href="#book" class="book-btn">Schedule Scan</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Surgical Services -->
+            <div class="service-card" id="surgery">
+                <div class="service-icon">🔪</div>
+                <div class="service-content">
+                    <span class="service-category">Surgery</span>
+                    <h3>Surgical Services</h3>
+                    <p class="service-description">Modern operating theaters with expert surgeons</p>
+                    <ul class="service-features">
+                        <li>General surgery</li>
+                        <li>Orthopedic surgery</li>
+                        <li>Cardiothoracic surgery</li>
+                        <li>Neurosurgeries</li>
+                        <li>Gynecological surgeries</li>
+                        <li>Day surgery procedures</li>
+                        <li>Laparoscopic/minimally invasive surgery</li>
+                    </ul>
+                    <div class="service-footer">
+                        <span class="service-price">Consultation required</span>
+                        <a href="#book" class="book-btn">Consult Surgeon</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Physiotherapy -->
+            <div class="service-card" id="therapy">
+                <div class="service-icon">🏃</div>
+                <div class="service-content">
+                    <span class="service-category">Rehabilitation</span>
+                    <h3>Physiotherapy</h3>
+                    <p class="service-description">Restore movement and function</p>
+                    <ul class="service-features">
+                        <li>Post-injury rehabilitation</li>
+                        <li>Post-surgical recovery</li>
+                        <li>Sports therapy</li>
+                        <li>Back and neck pain treatment</li>
+                        <li>Arthritis management</li>
+                        <li>Stroke rehabilitation</li>
+                        <li>Geriatric physiotherapy</li>
+                    </ul>
+                    <div class="service-footer">
+                        <span class="service-price">From KSH 2,000/session</span>
+                        <a href="#book" class="book-btn">Book Session</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Maternity Services -->
+            <div class="service-card" id="maternity">
+                <div class="service-icon">🤱</div>
+                <div class="service-content">
+                    <span class="service-category">Maternity</span>
+                    <h3>Maternity Services</h3>
+                    <p class="service-description">Comprehensive care for mothers and babies</p>
+                    <ul class="service-features">
+                        <li>Antenatal care (prenatal)</li>
+                        <li>Normal delivery services</li>
+                        <li>Cesarean section</li>
+                        <li>Postnatal care</li>
+                        <li>Newborn screening</li>
+                        <li>Breastfeeding support</li>
+                        <li>Parenting classes</li>
+                    </ul>
+                    <div class="service-footer">
+                        <span class="service-price">Maternity packages available</span>
+                        <a href="#book" class="book-btn">Book Appointment</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dental Services -->
+            <div class="service-card" id="dental">
+                <div class="service-icon">🦷</div>
+                <div class="service-content">
+                    <span class="service-category">Dental</span>
+                    <h3>Dental Services</h3>
+                    <p class="service-description">Complete oral healthcare</p>
+                    <ul class="service-features">
+                        <li>General dentistry</li>
+                        <li>Teeth cleaning and scaling</li>
+                        <li>Fillings and restorations</li>
+                        <li>Tooth extractions</li>
+                        <li>Root canal treatment</li>
+                        <li>Dental crowns and bridges</li>
+                        <li>Teeth whitening</li>
+                        <li>Orthodontic treatment (braces)</li>
+                    </ul>
+                    <div class="service-footer">
+                        <span class="service-price">From KSH 1,500</span>
+                        <a href="#book" class="book-btn">Book Dental Visit</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Eye Care -->
+            <div class="service-card" id="eyecare">
+                <div class="service-icon">👓</div>
+                <div class="service-content">
+                    <span class="service-category">Ophthalmology</span>
+                    <h3>Eye Care Services</h3>
+                    <p class="service-description">Comprehensive eye examinations and treatment</p>
+                    <ul class="service-features">
+                        <li>Eye examinations</li>
+                        <li>Glasses prescription</li>
+                        <li>Cataract screening</li>
+                        <li>Glaucoma testing</li>
+                        <li>Diabetic eye checks</li>
+                        <li>Pediatric eye care</li>
+                        <li>Contact lens fitting</li>
+                    </ul>
+                    <div class="service-footer">
+                        <span class="service-price">Eye exam: KSH 2,000</span>
+                        <a href="#book" class="book-btn">Book Eye Test</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Nutrition Services -->
+            <div class="service-card" id="nutrition">
+                <div class="service-icon">🥗</div>
+                <div class="service-content">
+                    <span class="service-category">Wellness</span>
+                    <h3>Nutrition & Dietetics</h3>
+                    <p class="service-description">Professional dietary advice for better health</p>
+                    <ul class="service-features">
+                        <li>Weight management programs</li>
+                        <li>Diabetes meal planning</li>
+                        <li>Sports nutrition</li>
+                        <li>Pediatric nutrition</li>
+                        <li>Pregnancy nutrition</li>
+                        <li>Food allergy counseling</li>
+                    </ul>
+                    <div class="service-footer">
+                        <span class="service-price">From KSH 3,000</span>
+                        <a href="#book" class="book-btn">Consult Dietitian</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mental Health -->
+            <div class="service-card" id="mental">
+                <div class="service-icon">🧘</div>
+                <div class="service-content">
+                    <span class="service-category">Mental Health</span>
+                    <h3>Mental Health Services</h3>
+                    <p class="service-description">Support for psychological well-being</p>
+                    <ul class="service-features">
+                        <li>Psychiatric consultations</li>
+                        <li>Counseling and therapy</li>
+                        <li>Depression treatment</li>
+                        <li>Anxiety management</li>
+                        <li>Stress management</li>
+                        <li>Addiction counseling</li>
+                        <li>Family therapy</li>
+                    </ul>
+                    <div class="service-footer">
+                        <span class="service-price">Confidential care</span>
+                        <a href="#book" class="book-btn">Book Session</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Home Care -->
+            <div class="service-card" id="homecare">
+                <div class="service-icon">🏠</div>
+                <div class="service-content">
+                    <span class="service-category">Home Care</span>
+                    <h3>Home Healthcare Services</h3>
+                    <p class="service-description">Quality healthcare in the comfort of your home</p>
+                    <ul class="service-features">
+                        <li>Home nursing care</li>
+                        <li>Elderly care at home</li>
+                        <li>Post-operative home care</li>
+                        <li>Home physiotherapy</li>
+                        <li>Medical equipment rental</li>
+                        <li>Palliative care</li>
+                    </ul>
+                    <div class="service-footer">
+                        <span class="service-price">Customized packages</span>
+                        <a href="#book" class="book-btn">Request Service</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Health Screenings -->
+            <div class="service-card" id="screening">
+                <div class="service-icon">📋</div>
+                <div class="service-content">
+                    <span class="service-category">Preventive</span>
+                    <h3>Health Screenings</h3>
+                    <p class="service-description">Comprehensive health check packages</p>
+                    <ul class="service-features">
+                        <li>Basic health check-up</li>
+                        <li>Comprehensive executive check-up</li>
+                        <li>Cardiac screening</li>
+                        <li>Cancer screening</li>
+                        <li>Well woman exam</li>
+                        <li>Well man exam</li>
+                        <li>Pre-employment check-ups</li>
+                    </ul>
+                    <div class="service-footer">
+                        <span class="service-price">Packages from KSH 5,000</span>
+                        <a href="#book" class="book-btn">View Packages</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="insurance-section">
+            <h2>🏥 Insurance Partners</h2>
+            <p>We accept various insurance plans. Contact us to verify your coverage.</p>
+            <div class="insurance-logos">
+                <span class="insurance-item">NHIF</span>
+                <span class="insurance-item">AAR Insurance</span>

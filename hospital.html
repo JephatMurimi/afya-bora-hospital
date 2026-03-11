@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Afya Bora Hospital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header Section - Light Blue -->
+    <header>
+        <div class="logo-container">
+             <img src="C:\xampp\htdocs\Hospital\hospital.png" alt= "Afya Bora logo" class="logo">
+            <h1 class="hospital-name">Afya Bora Hospital</h1>
+        </div>
+        
+        <nav>
+            <ul>
+                <li><a href="hospital.html">Home</a></li>
+                <li>
+                    <a href="departments.html">Departments</a>
+                    <div class="dropdown-content">
+                        <a href="departments.html#emergency">Emergency Department</a>
+                        <a href="departments.html#cardiology">Cardiology</a>
+                        <a href="departments.html#pediatrics">Pediatrics</a>
+                        <a href="departments.html#orthopedics">Orthopedics</a>
+                        <a href="departments.html#neurology">Neurology</a>
+                        <a href="departments.html#obgyn">OB/GYN</a>
+                    </div>
+                </li>
+                <li>
+                    <a href="services-offered.html">Services Offered</a>
+                    <div class="dropdown-content">
+                        <a href="services-offered.html#consultation">Medical Consultation</a>
+                        <a href="services-offered.html#pharmacy">Pharmacy Services</a>
+                        <a href="services-offered.html#laboratory">Laboratory Services</a>
+                        <a href="services-offered.html#radiology">Radiology & Imaging</a>
+                        <a href="services-offered.html#surgery">Surgical Services</a>
+                        <a href="services-offered.html#therapy">Therapy Services</a>
+                    </div>
+                </li>
+                <li>
+                    <a href="careers.html">Careers</a>
+                    <div class="dropdown-content">
+                        <a href="careers.html#doctors">Doctor Positions</a>
+                        <a href="careers.html#nurses">Nurse Positions</a>
+                        <a href="careers.html#admin">Administrative</a>
+                        <a href="careers.html#support">Support Staff</a>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Body Section - Light Green -->
+    <main>
+        <div class="intro-section">
+            <h2>Welcome to Afya Bora Hospital</h2>
+            <p>Afya Bora Hospital was founded in 2022 to address the growing need for accessible, high-quality healthcare services in the rapidly expanding region. Our history is rooted in a commitment to community well-being and a vision for a healthier future.</p>
+            <div style="margin-top: 20px;">
+                <a href="departments.html" style="background: #1976d2; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; margin-right: 10px;">Our Departments</a>
+                <a href="services-offered.html" style="background: #2e7d32; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; margin-right: 10px;">View Services</a>
+                <a href="careers.html" style="background: #c62828; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px;">Join Our Team</a>
+            </div>
+        </div>
+
+        <div class="table-section">
+            <h2>Patient Registration</h2>
+            
+            <!-- Patient Registration Form -->
+            <div class="patient-form">
+                <h3>Add New Patient</h3>
+                <form action="add_patient.php" method="POST">
+                    <div class="form-group">
+                        <label for="first_name">First Name:</label>
+                        <input type="text" id="first_name" name="first_name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="last_name">Last Name:</label>
+                        <input type="text" id="last_name" name="last_name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="id_number">ID Number:</label>
+                        <input type="text" id="id_number" name="id_number" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="gender">Gender:</label>
+                        <select id="gender" name="gender" required>
+                            <option value="">Select Gender</option>
+                            <option value="Male">Male</option>
+                            <option value="Female">Female</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="diagnosis">Diagnosis:</label>
+                        <textarea id="diagnosis" name="diagnosis" rows="3" required></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="drug">Drug:</label>
+                        <input type="text" id="drug" name="drug" required>
+                    </div>
+                    
+                    <button type="submit">Register Patient</button>
+                    <button type="reset">Reset Form</button>
+                </form>
+            </div>
+
+            <!-- Patient Records Table -->
+            <h3>Current Patient Records</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>First Name</th>
+                        <th>Last Name</th>
+                        <th>ID Number</th>
+                        <th>Gender</th>
+                        <th>Diagnosis</th>
+                        <th>Drug</th>
+                    </tr>
+                </thead>
+
+            </table>
+            
+            <div style="margin-top: 20px; text-align: right;">
+                <a href="register.php" style="background: #1976d2; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px;">Register for Malaria Research →</a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer Section - Light Coral -->
+    <footer>
+        <div class="contact-info">
+            <h3>Contact Us</h3>
+            <p><strong>Phone:</strong> +254 700 000 000</p>
+            <p><strong>Email:</strong> info@afyaborahospital.co.ke</p>
+            <p><strong>Postal Address:</strong> P.O. Box 12345-00100, Nairobi, Kenya</p>
+            <p style="margin-top: 10px;">
+                <a href="departments.html" style="color: #c62828; text-decoration: none; margin-right: 15px;">Departments</a> |
+                <a href="services.html" style="color: #c62828; text-decoration: none; margin: 0 15px;">Services</a> |
+                <a href="careers.html" style="color: #c62828; text-decoration: none; margin-left: 15px;">Careers</a>
+            </p>
+        </div>
+        
+        <marquee behavior="scroll" direction="left">Quick recovery • Visit our departments page for specialized care • Check out career opportunities • We're hiring!</marquee>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Afya Bora Hospital • Careers</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', 'Segoe UI', Roboto, sans-serif;
+        }
+
+        body {
+            background: #f0f7fc;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* header consistent with brand */
+        .header {
+            background-color: #0f4b62;
+            color: white;
+            padding: 1rem 2.5rem;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            box-shadow: 0 8px 16px #083d50;
+        }
+
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .logo-icon img {
+         width: 60px;
+         height: 60px;
+         object-fit: contain;
+         border-radius: 80%;
+        }
+        }
+
+        .hospital-name {
+            font-size: 2.2rem;
+            font-weight: 400;
+            letter-spacing: 1.5px;
+            border-left: 3px solid #ffcf8d;
+            padding-left: 20px;
+        }
+
+        .nav {
+            margin-left: auto;
+            display: flex;
+            gap: 32px;
+        }
+        .nav a {
+            color: #f9edd8;
+            text-decoration: none;
+            font-size: 1.25rem;
+            font-weight: 500;
+            padding: 8px 16px;
+            border-radius: 40px;
+            transition: 0.2s;
+        }
+        .nav a:hover, .nav a.active {
+            background: #20799b;
+            color: white;
+        }
+        .nav a.active {
+            background: #2b8eb3;
+            font-weight: 600;
+        }
+
+        /* careers header */
+        .careers-lead {
+            background: linear-gradient(135deg, #b5dff0, #9bd0e8);
+            margin: 30px 30px 0 30px;
+            padding: 35px 45px;
+            border-radius: 90px 12px 90px 12px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: 0 18px 24px -10px #207699;
+        }
+
+        .careers-lead h1 {
+            font-size: 3rem;
+            font-weight: 600;
+            color: #00364a;
+            letter-spacing: -0.5px;
+        }
+        .careers-lead span {
+            background: #154f67;
+            color: #fdebb3;
+            padding: 15px 30px;
+            border-radius: 60px;
+            font-size: 1.7rem;
+            font-weight: 400;
+        }
+
+        /* main job listing grid */
+        .jobs-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 40px;
+            padding: 50px 30px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .job-card {
+            background: white;
+            width: 340px;
+            border-radius: 70px 16px 70px 16px;
+            padding: 30px 25px 25px;
+            box-shadow: 0 30px 30px -15px #0b5d7a80;
+            transition: 0.3s;
+            border: 2px solid #b7e2f0;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+        }
+
+        .job-card:hover {
+            transform: translateY(-10px);
+            border-color: #f5c984;
+            box-shadow: 0 40px 32px -12px #096787;
+        }
+
+        .job-icon {
+            background: #ecf9ff;
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: -10px auto 15px;
+            border: 5px solid #1a7d9f;
+        }
+        .job-icon svg {
+            width: 60px;
+            height: 60px;
+        }
+
+        .job-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #003e57;
+            text-align: center;
+            margin-bottom: 6px;
+        }
+
+        .dept-name {
+            background: #d1effa;
+            color: #11536b;
+            font-weight: 600;
+            font-size: 1.1rem;
+            padding: 8px 14px;
+            border-radius: 50px;
+            display: inline-block;
+            margin: 8px auto 15px;
+        }
+
+        .job-desc {
+            color: #124f65;
+            font-size: 1rem;
+            line-height: 1.5;
+            padding: 0 8px 12px;
+            border-bottom: 2px dotted #9bcddf;
+        }
+
+        .job-meta {
+            display: flex;
+            justify-content: space-between;
+            background: #f2fafe;
+            padding: 12px 15px;
+            border-radius: 60px;
+            margin: 18px 0 12px;
+            font-weight: 600;
+            color: #074a60;
+        }
+
+        .apply-btn {
+            background: #1f7c9c;
+            border: none;
+            color: white;
+            font-weight: 700;
+            font-size: 1.4rem;
+            padding: 16px 8px;
+            border-radius: 60px;
+            cursor: pointer;
+            box-shadow: 0 7px 0 #094559;
+            transition: 0.1s linear;
+            width: 100%;
+            margin-top: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .apply-btn:active {
+            transform: translateY(6px);
+            box-shadow: 0 2px 0 #094559;
+        }
+
+        .apply-btn small {
+            font-size: 1rem;
+            font-weight: 400;
+        }
+
+        /* career culture section */
+        .culture-box {
+            background: #1d627b;
+            color: #fef7dd;
+            margin: 20px 30px 40px;
+            padding: 40px 35px;
+            border-radius: 100px 12px 100px 12px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            align-items: center;
+            font-size: 1.5rem;
+        }
+
+        .culture-box span {
+            background: #f5d992;
+            color: #003249;
+            padding: 18px 32px;
+            border-radius: 60px;
+            font-weight: 700;
+        }
+
+        .footer {
+            background: #063a4a;
+            color: #fffedf;
+            text-align: center;
+            padding: 25px;
+            margin-top: 30px;
+            font-size: 1.2rem;
+        }
+
+        /* quick demo message */
+        .demo-note {
+            background: #fffbcb;
+            color: #9d4b1d;
+            padding: 15px 30px;
+            margin: 20px 30px 0;
+            border-radius: 60px;
+            font-weight: 500;
+            text-align: center;
+            font-size: 1.2rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- header (same as main site) -->
+    <div class="header">
+        <div class="logo-area">
+            <div class="logo-icon">
+               <div class="logo-icon">
+                    <img src="C:\xampp\htdocs\Hospital\hospital.png" alt= "Afya Bora logo">
+               </div>
+            </div>
+            <div class="hospital-name">AFYA BORA HOSPITAL</div>
+        </div>
+        <div class="nav">
+            <a href="#">Home</a>
+            <a href="#">Services</a>
+            <a href="#" class="active">Careers</a>
+            <a href="#">Contact</a>
+        </div>
+    </div>
+
+    <!-- careers prominent header -->
+    <div class="careers-lead">
+        <h1>💼 JOIN OUR TEAM</h1>
+        <span>careers at Afya Bora</span>
+    </div>
+
+    <!-- demo note : interactive click on "apply" shows message (just for demonstration) -->
+    <div class="demo-note">
+        ⚕️ Click on any "Apply Now" button to see a demo application message.
+    </div>
+
+    <!-- JOB LISTINGS GRID – exactly careers information -->
+    <div class="jobs-container">
+        <!-- career 1: Registered Nurse (inpatient) -->
+        <div class="job-card">
+            <div class="job-icon">
+                <svg viewBox="0 0 100 100">
+                    <circle cx="50" cy="35" r="22" fill="#226688" />
+                    <rect x="30" y="53" width="40" height="30" fill="#308caa" rx="8"/>
+                    <path d="M20 80 L80 80" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+                    <circle cx="50" cy="35" r="6" fill="white" />
+                </svg>
+            </div>
+            <div class="job-title">Registered Nurse</div>
+            <div class="dept-name">🏥 Inpatient Department</div>
+            <div class="job-desc">Provide comprehensive care, monitor patients, administer meds. Rotating shifts.</div>
+            <div class="job-meta">
+                <span>📍 Mombasa Rd</span>
+                <span>⏰ Full‑time</span>
+            </div>
+            <button class="apply-btn" onclick="demoApply('Registered Nurse')">📋 Apply now <small>→</small></button>
+        </div>
+
+        <!-- career 2: Laboratory Technologist -->
+        <div class="job-card">
+            <div class="job-icon">
+                <svg viewBox="0 0 100 100">
+                    <path d="M40 30 L60 30 L70 60 L30 60 Z" fill="#5f9db2" />
+                    <circle cx="50" cy="45" r="15" fill="#e0f2f5" stroke="#0b6885" stroke-width="4"/>
+                </svg>
+            </div>
+            <div class="job-title">Lab Technologist</div>
+            <div class="dept-name">🔬 Laboratory</div>
+            <div class="job-desc">Perform hematology, malaria tests, chemistry analysis. Ensure quality control.</div>
+            <div class="job-meta">
+                <span>📍 Nairobi</span>
+                <span>⏰ Day shift</span>
+            </div>
+            <button class="apply-btn" onclick="demoApply('Lab Technologist')">📋 Apply now <small>→</small></button>
+        </div>
+
+        <!-- career 3: Medical Officer (outpatient) -->
+        <div class="job-card">
+            <div class="job-icon">
+                <svg viewBox="0 0 100 100">
+                    <path d="M30 40 L70 40 L70 70 L30 70Z" fill="#137a9c" />
+                    <circle cx="50" cy="25" r="18" fill="#226688" />
+                    <path d="M40 80 L60 80" stroke="white" stroke-width="8"/>
+                </svg>
+            </div>
+            <div class="job-title">Medical Officer</div>
+            <div class="dept-name">🩺 Outpatient Clinic</div>
+            <div class="job-desc">Diagnose and treat outpatients, health education, supervise junior staff.</div>
+            <div class="job-meta">
+                <span>📍 Kisumu</span>
+                <span>⏰ 40 hrs/week</span>
+            </div>
+            <button class="apply-btn" onclick="demoApply('Medical Officer')">📋 Apply now <small>→</small></button>
+        </div>
+
+        <!-- career 4: Radiographer -->
+        <div class="job-card">
+            <div class="job-icon">
+                <svg viewBox="0 0 100 100">
+                    <rect x="25" y="30" width="50" height="35" rx="10" fill="#145872" />
+                    <circle cx="50" cy="48" r="12" fill="#b1dae5" />
+                    <path d="M30 75 L70 75" stroke="#0f506b" stroke-width="8"/>
+                </svg>
+            </div>
+            <div class="job-title">Radiographer</div>
+            <div class="dept-name">📷 Radiology</div>
+            <div class="job-desc">Perform X‑ray, ultrasound, MRI; maintain imaging equipment.</div>
+            <div class="job-meta">
+                <span>📍 Nairobi</span>
+                <span>⏰ Full‑time</span>
+            </div>
+            <button class="apply-btn" onclick="demoApply('Radiographer')">📋 Apply now <small>→</small></button>
+        </div>
+
+        <!-- career 5: Pharmacist -->
+        <div class="job-card">
+            <div class="job-icon">
+                <svg viewBox="0 0 100 100">
+                    <rect x="35" y="25" width="30" height="50" rx="8" fill="#2787a0" />
+                    <circle cx="50" cy="35" r="10" fill="#f9eeca" />
+                    <path d="M35 60 L65 60" stroke="#ffdb8a" stroke-width="8"/>
+                </svg>
+            </div>
+            <div class="job-title">Pharmacist</div>
+            <div class="dept-name">💊 Pharmacy</div>
+            <div class="job-desc">Dispense medication, counsel patients, manage inventory.</div>
+            <div class="job-meta">
+                <span>📍 Mombasa</span>
+                <span>⏰ Rotational</span>
+            </div>
+            <button class="apply-btn" onclick="demoApply('Pharmacist')">📋 Apply now <small>→</small></button>
+        </div>
+
+        <!-- career 6: Physiotherapist -->
+        <div class="job-card">
+            <div class="job-icon">
+                <svg viewBox="0 0 100 100">
+                    <circle cx="35" cy="60" r="12" fill="#236479"/>
+                    <circle cx="65" cy="60" r="12" fill="#236479"/>
+                    <path d="M20 30 Q50 10 80 30" stroke="#bfa281" stroke-width="12" fill="none"/>
+                </svg>
+            </div>
+            <div class="job-title">Physiotherapist</div>
+            <div class="dept-name">💪 Rehab & Sports</div>
+            <div class="job-desc">Treat musculoskeletal conditions, post‑surgery rehab, mobility plans.</div>
+            <div class="job-meta">
+                <span>📍 Eldoret</span>
+                <span>⏰ Part‑time</span>
+            </div>
+            <button class="apply-btn" onclick="demoApply('Physiotherapist')">📋 Apply now <small>→</small></button>
+        </div>
+
+        <!-- career 7: Dental Surgeon -->
+        <div class="job-card">
+            <div class="job-icon">
+                <svg viewBox="0 0 100 100">
+                    <circle cx="50" cy="50" r="25" fill="#e5f1f7" stroke="#13758f" stroke-width="5"/>
+                    <path d="M38 45 L45 55 L60 40" stroke="#9e622b" stroke-width="6" stroke-linecap="round"/>
+                </svg>
+            </div>
+            <div class="job-title">Dental Surgeon</div>
+            <div class="dept-name">🦷 Dental Clinic</div>
+            <div class="job-desc">Extractions, root canals, prosthetics, oral hygiene education.</div>
+            <div class="job-meta">
+                <span>📍 Nairobi</span>
+                <span>⏰ Full‑time</span>
+            </div>
+            <button class="apply-btn" onclick="demoApply('Dental Surgeon')">📋 Apply now <small>→</small></button>
+        </div>
+
+        <!-- career 8: IT Support (health informatics) -->
+        <div class="job-card">
+            <div class="job-icon">
+                <svg viewBox="0 0 100 100">
+                    <rect x="30" y="35" width="40" height="35" rx="8" fill="#217290" />
+                    <circle cx="50" cy="80" r="8" fill="#217290" />
+                    <path d="M40 45 L60 45" stroke="white" stroke-width="6"/>
+                </svg>
+            </div>
+            <div class="job-title">IT Support</div>
+            <div class="dept-name">💻 Health Informatics</div>
+            <div class="job-desc">Maintain EMR, network, helpdesk; health systems experience preferred.</div>
+            <div class="job-meta">
+                <span>📍 Nairobi</span>
+                <span>⏰ Full‑time</span>
+            </div>
+            <button class="apply-btn" onclick="demoApply('IT Support')">📋 Apply now <small>→</small></button>
+        </div>
+    </div>
+
+    <!-- career culture & benefits -->
+    <div class="culture-box">
+        <span>🌟 growth • respect • impact</span>
+        <p>Afya Bora offers competitive salaries, CME, and a supportive community.</p>
+    </div>
+
+    <!-- footer -->
+    <div class="footer">
+        ✦ Afya Bora Hospital – where careers heal and flourish ✦<br>
+        📧 hr@afyabora.or.ke   |   ☎  +254 722 111 444
+    </div>
+
+    <!-- tiny script for demo apply action -->
+    <script>
+        function demoApply(jobTitle) {
+            alert(`📬 Thank you for your interest in the ${jobTitle} position.\n\n(This is a demo — in the real website you would be redirected to an application form.)\n\nYour inquiry has been noted. We will reach out to you shortly.`);
+        }
+    </script>
+</body>
+</html>

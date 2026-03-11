@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Departments - Afya Bora Hospital</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .page-header {
+            background: linear-gradient(135deg, #1976d2, #0d47a1);
+            color: white;
+            padding: 50px 20px;
+            text-align: center;
+            border-radius: 10px;
+            margin-bottom: 40px;
+        }
+        
+        .departments-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            padding: 20px;
+        }
+        
+        .department-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        
+        .department-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .department-icon {
+            background: #e3f2fd;
+            padding: 30px;
+            text-align: center;
+            font-size: 48px;
+        }
+        
+        .department-content {
+            padding: 20px;
+        }
+        
+        .department-content h3 {
+            color: #1976d2;
+            margin-bottom: 10px;
+        }
+        
+        .department-services {
+            list-style: none;
+            margin: 15px 0;
+        }
+        
+        .department-services li {
+            padding: 5px 0;
+            border-bottom: 1px solid #f0f0f0;
+        }
+        
+        .department-services li:before {
+            content: "✓";
+            color: #4caf50;
+            margin-right: 10px;
+        }
+        
+        .contact-doctor {
+            display: inline-block;
+            background: #1976d2;
+            color: white;
+            padding: 8px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 15px;
+        }
+        
+        .contact-doctor:hover {
+            background: #0d47a1;
+        }
+        
+        .stats-section {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            background: #f5f5f5;
+            padding: 40px;
+            border-radius: 10px;
+            margin: 40px 0;
+        }
+        
+        .stat-item {
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 36px;
+            font-weight: bold;
+            color: #1976d2;
+        }
+        
+        .department-highlight {
+            background: #e8f5e9;
+            padding: 30px;
+            border-radius: 10px;
+            margin: 30px 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+             <img src="C:\xampp\htdocs\Hospital\hospital.png" alt= "Afya Bora logo" class="logo">
+            <h1 class="hospital-name">Afya Bora Hospital</h1>
+        </div>
+        
+        <nav>
+            <ul>
+                <li><a href="hospital.html">Home</a></li>
+                <li>
+                    <a href="departments.html">Departments</a>
+                    <div class="dropdown-content">
+                        <a href="#emergency">Emergency Medicine</a>
+                        <a href="#cardiology">Cardiology</a>
+                        <a href="#pediatrics">Pediatrics</a>
+                        <a href="#orthopedics">Orthopedics</a>
+                        <a href="#neurology">Neurology</a>
+                        <a href="#obgyn">OB/GYN</a>
+                    </div>
+                </li>
+                <li>
+                    <a href="services.html">Services Offered</a>
+                    <div class="dropdown-content">
+                        <a href="services.html#consultation">Medical Consultation</a>
+                        <a href="services.html#pharmacy">Pharmacy Services</a>
+                        <a href="services.html#laboratory">Laboratory</a>
+                        <a href="services.html#radiology">Radiology</a>
+                    </div>
+                </li>
+                <li>
+                    <a href="careers.html">Careers</a>
+                    <div class="dropdown-content">
+                        <a href="careers.html#doctors">Doctor Positions</a>
+                        <a href="careers.html#nurses">Nurse Positions</a>
+                        <a href="careers.html#admin">Administrative</a>
+                        <a href="careers.html#support">Support Staff</a>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="page-header">
+            <h1>🏥 Our Medical Departments</h1>
+            <p>Comprehensive Healthcare Services Under One Roof</p>
+            <p>24 specialized departments with expert medical professionals</p>
+        </div>
+
+        <div class="stats-section">
+            <div class="stat-item">
+                <div class="stat-number">24</div>
+                <div>Specialized Departments</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">150+</div>
+                <div>Specialist Doctors</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">500+</div>
+                <div>Support Staff</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">24/7</div>
+                <div>Emergency Care</div>
+            </div>
+        </div>
+
+        <div class="departments-grid">
+            <!-- Emergency Department -->
+            <div class="department-card" id="emergency">
+                <div class="department-icon">🚑</div>
+                <div class="department-content">
+                    <h3>Emergency Medicine</h3>
+                    <p><strong>Head of Department:</strong> Dr. James Wilson</p>
+                    <p><strong>Contact:</strong> +254 700 000 911</p>
+                    <p><strong>Location:</strong> Ground Floor, Main Block</p>
+                    <ul class="department-services">
+                        <li>24/7 Emergency Care</li>
+                        <li>Trauma Management</li>
+                        <li>Critical Care</li>
+                        <li>Resuscitation</li>
+                        <li>Emergency Surgery</li>
+                    </ul>
+                    <a href="#contact" class="contact-doctor">Contact Department</a>
+                </div>
+            </div>
+
+            <!-- Cardiology Department -->
+            <div class="department-card" id="cardiology">
+                <div class="department-icon">❤️</div>
+                <div class="department-content">
+                    <h3>Cardiology</h3>
+                    <p><strong>Head of Department:</strong> Dr. Sarah Chen</p>
+                    <p><strong>Contact:</strong> +254 700 000 234</p>
+                    <p><strong>Location:</strong> 2nd Floor, East Wing</p>
+                    <ul class="department-services">
+                        <li>Heart Consultations</li>
+                        <li>ECG and Echocardiography</li>
+                        <li>Angioplasty</li>
+                        <li>Cardiac Surgery</li>
+                        <li>Heart Failure Management</li>
+                    </ul>
+                    <a href="#contact" class="contact-doctor">Contact Department</a>
+                </div>
+            </div>
+
+            <!-- Pediatrics Department -->
+            <div class="department-card" id="pediatrics">
+                <div class="department-icon">👶</div>
+                <div class="department-content">
+                    <h3>Pediatrics</h3>
+                    <p><strong>Head of Department:</strong> Dr. Michael Okonkwo</p>
+                    <p><strong>Contact:</strong> +254 700 000 345</p>
+                    <p><strong>Location:</strong> 3rd Floor, Children's Wing</p>
+                    <ul class="department-services">
+                        <li>Newborn Care</li>
+                        <li>Well-child Checkups</li>
+                        <li>Vaccinations</li>
+                        <li>Pediatric Emergency</li>
+                        <li>Developmental Assessment</li>
+                    </ul>
+                    <a href="#contact" class="contact-doctor">Contact Department</a>
+                </div>
+            </div>
+
+            <!-- Orthopedics Department -->
+            <div class="department-card" id="orthopedics">
+                <div class="department-icon">🦴</div>
+                <div class="department-content">
+                    <h3>Orthopedics</h3>
+                    <p><strong>Head of Department:</strong> Dr. Robert Kipchoge</p>
+                    <p><strong>Contact:</strong> +254 700 000 456</p>
+                    <p><strong>Location:</strong> 1st Floor, West Wing</p>
+                    <ul class="department-services">
+                        <li>Fracture Care</li>
+                        <li>Joint Replacement</li>
+                        <li>Sports Injuries</li>
+                        <li>Spine Surgery</li>
+                        <li>Arthritis Management</li>
+                    </ul>
+                    <a href="#contact" class="contact-doctor">Contact Department</a>
+                </div>
+            </div>
+
+            <!-- Neurology Department -->
+            <div class="department-card" id="neurology">
+                <div class="department-icon">🧠</div>
+                <div class="department-content">
+                    <h3>Neurology</h3>
+                    <p><strong>Head of Department:</strong> Dr. Elizabeth Wanjiku</p>
+                    <p><strong>Contact:</strong> +254 700 000 567</p>
+                    <p><strong>Location:</strong> 4th Floor, North Wing</p>
+                    <ul class="department-services">
+                        <li>Stroke Care</li>
+                        <li>Epilepsy Management</li>
+                        <li>Brain Surgery</li>
+                        <li>Memory Disorders</li>
+                        <li>Parkinson's Treatment</li>
+                    </ul>
+                    <a href="#contact" class="contact-doctor">Contact Department</a>
+                </div>
+            </div>
+
+            <!-- Obstetrics & Gynecology -->
+            <div class="department-card" id="obgyn">
+                <div class="department-icon">🤰</div>
+                <div class="department-content">
+                    <h3>Obstetrics & Gynecology</h3>
+                    <p><strong>Head of Department:</strong> Dr. Grace Atieno</p>
+                    <p><strong>Contact:</strong> +254 700 000 678</p>
+                    <p><strong>Location:</strong> 2nd Floor, Maternity Wing</p>
+                    <ul class="department-services">
+                        <li>Prenatal Care</li>
+                        <li>Delivery Services</li>
+                        <li>Family Planning</li>
+                        <li>Gynecological Surgery</li>
+                        <li>Women's Health Screening</li>
+                    </ul>
+                    <a href="#contact" class="contact-doctor">Contact Department</a>
+                </div>
+            </div>
+
+            <!-- Ophthalmology -->
+            <div class="department-card" id="ophthalmology">
+                <div class="department-icon">👁️</div>
+                <div class="department-content">
+                    <h3>Ophthalmology</h3>
+                    <p><strong>Head of Department:</strong> Dr. Thomas Maina</p>
+                    <p><strong>Contact:</strong> +254 700 000 789</p>
+                    <p><strong>Location:</strong> 1st Floor, South Wing</p>
+                    <ul class="department-services">
+                        <li>Eye Examinations</li>
+                        <li>Cataract Surgery</li>
+                        <li>Glaucoma Treatment</li>
+                        <li>Pediatric Eye Care</li>
+                        <li>LASIK Surgery</li>
+                    </ul>
+                    <a href="#contact" class="contact-doctor">Contact Department</a>
+                </div>
+            </div>
+
+            <!-- Dentistry -->
+            <div class="department-card" id="dentistry">
+                <div class="department-icon">🦷</div>
+                <div class="department-content">
+                    <h3>Dentistry</h3>
+                    <p><strong>Head of Department:</strong> Dr. Patricia Odhiambo</p>
+                    <p><strong>Contact:</strong> +254 700 000 890</p>
+                    <p><strong>Location:</strong> Ground Floor, Dental Clinic</p>
+                    <ul class="department-services">
+                        <li>General Dentistry</li>
+                        <li>Orthodontics</li>
+                        <li>Oral Surgery</li>
+                        <li>Teeth Whitening</li>
+                        <li>Pediatric Dentistry</li>
+                    </ul>
+                    <a href="#contact" class="contact-doctor">Contact Department</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="department-highlight">
+            <h2>🌟 Featured Department: Cancer Center</h2>
+            <p>Our newly opened Cancer Center offers comprehensive oncology services including chemotherapy, radiation therapy, and supportive care. Led by world-class oncologists, we provide compassionate care for cancer patients.</p>
+            <p><strong>Contact Cancer Center:</strong> +254 700 000 999</p>
+        </div>
+
+        <div style="background: #e3f2fd; padding: 30px; border-radius: 10px; margin: 30px 0;">
+            <h3>📋 Department Hours</h3>
+            <table style="width: 100%; border-collapse: collapse;">
+                <tr style="background: #1976d2; color: white;">
+                    <th style="padding: 10px;">Department</th>
+                    <th style="padding: 10px;">Weekdays</th>
+                    <th style="padding: 10px;">Saturday</th>
+                    <th style="padding: 10px;">Sunday</th>
+                </tr>
+                <tr style="background: white;">
+                    <td style="padding: 10px; border: 1px solid #ddd;">Emergency</td>
+                    <td style="padding: 10px; border: 1px solid #ddd;">24/7</td>
+                    <td style="padding: 10px; border: 1px solid #ddd;">24/7</td>
+                    <td style="padding: 10px; border: 1px solid #ddd;">24/7</td>
+                </tr>
+                <tr style="background: #f5f5f5;">
+                    <td style="padding: 10px; border: 1px solid #ddd;">Outpatient Clinics</td>
+                    <td style="padding: 10px; border: 1px solid #ddd;">8:00am - 8:00pm</td>
+                    <td style="padding: 10px; border: 1px solid #ddd;">9:00am - 5:00pm</td>
+                    <td style="padding: 10px; border: 1px solid #ddd;">Closed</td>
+                </tr>
+                <tr style="background: white;">
+                    <td style="padding: 10px; border: 1px solid #ddd;">Pharmacy</td>
+                    <td style="padding: 10px; border: 1px solid #ddd;">7:00am - 10:00pm</td>
+                    <td style="padding: 10px; border: 1px solid #ddd;">8:00am - 8:00pm</td>
+                    <td style="padding: 10px; border: 1px solid #ddd;">9:00am - 5:00pm</td>
+                </tr>
+            </table>
+        </div>
+    </main>
+
+    <footer>
+        <div class="contact-info">
+            <h3>Contact Us</h3>
+            <p><strong>Main Switchboard:</strong> +254 700 000 000</p>
+            <p><strong>Emergency:</strong> +254 700 000 911</p>
+            <p><strong>Email:</strong> info@afyaborahospital.co.ke</p>
+            <p><strong>Address:</strong> P.O. Box 12345-00100, Nairobi, Kenya</p>
+        </div>
+        
+        <marquee behavior="scroll" direction="left">Quick recovery • 24 Departments • Expert Care • Compassionate Service</marquee>
+    </footer>
+</body>
+</html>
